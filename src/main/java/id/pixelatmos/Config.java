@@ -6,7 +6,8 @@ public final class Config {
 
 	/** Bumped when defaults change enough that an older saved file should be replaced. */
 	static final int VERSION = 2;
-	public int configVersion = VERSION;
+	/** 0 until written by ConfigIO.save, so a file from before versioning reads as old. */
+	public int configVersion;
 
 	// ---- general
 	public boolean enabled = true;

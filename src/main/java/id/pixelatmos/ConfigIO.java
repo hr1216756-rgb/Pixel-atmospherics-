@@ -36,6 +36,7 @@ final class ConfigIO {
 
 	static void save() {
 		Config.INSTANCE.sanitize();
+		Config.INSTANCE.configVersion = Config.VERSION;
 		try {
 			Files.writeString(FILE, GSON.toJson(Config.INSTANCE));
 		} catch (IOException e) {

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "pixelatmos",
+  "version": "${version}",
+  "name": "Pixel Atmosphere",
+  "description": "Shader-style visuals as a mod: god rays, falling leaves, pixel wind, beach waves, underwater light shafts, haze, Ghibli pixel clouds and sun shadows. Everything is configurable (press V).",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["id.pixelatmos.PixelAtmosClient"] },
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

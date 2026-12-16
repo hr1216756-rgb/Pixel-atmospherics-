@@ -108,8 +108,8 @@ final class ConfigScreen extends Screen {
 		Config c = Config.INSTANCE;
 		switch (level) {
 			case 0 -> {
-				c.leafMax = 80; c.leafRange = 14; c.windLineCount = 14; c.windLineLength = 8;
-				c.godRayCount = 12; c.shaftCount = 14; c.waveRes = 2; c.waveRange = 16;
+				c.leafMax = 80; c.leafRange = 14; c.windLineCount = 5; c.windLineLength = 8;
+				c.godRayCount = 12; c.shaftCount = 10; c.waveRes = 2; c.waveRange = 16;
 				c.hazeLayers = 3; c.cloudCell = 20; c.cloudRadius = 220; c.shadows = false;
 			}
 			case 1 -> {
@@ -118,8 +118,8 @@ final class ConfigScreen extends Screen {
 				c.hazeLayers = d.hazeLayers; c.cloudCell = d.cloudCell; c.cloudRadius = d.cloudRadius; c.shadows = d.shadows;
 			}
 			default -> {
-				c.leafMax = 420; c.leafRange = 28; c.windLineCount = 70; c.windLineLength = 18;
-				c.godRayCount = 34; c.shaftCount = 64; c.waveRes = 4; c.waveRange = 32;
+				c.leafMax = 420; c.leafRange = 28; c.windLineCount = 24; c.windLineLength = 18;
+				c.godRayCount = 34; c.shaftCount = 48; c.waveRes = 4; c.waveRange = 32;
 				c.hazeLayers = 8; c.cloudCell = 10; c.cloudRadius = 480; c.shadows = true;
 			}
 		}
@@ -144,7 +144,7 @@ final class ConfigScreen extends Screen {
 			decimal("Wind strength", 0, 3, 0.05, c -> c.windStrength, (c, v) -> c.windStrength = v),
 			decimal("Gustiness", 0, 3, 0.05, c -> c.windGust, (c, v) -> c.windGust = v),
 			decimal("Turbulence", 0, 3, 0.05, c -> c.windTurbulence, (c, v) -> c.windTurbulence = v),
-			whole("Line count", 0, 150, c -> c.windLineCount, (c, v) -> c.windLineCount = v),
+			whole("Line count", 0, 60, c -> c.windLineCount, (c, v) -> c.windLineCount = v),
 			whole("Line length", 3, 24, c -> c.windLineLength, (c, v) -> c.windLineLength = v),
 			decimal("Line speed", 0.1, 4, 0.05, c -> c.windLineSpeed, (c, v) -> c.windLineSpeed = v),
 			decimal("Line opacity", 0, 1, 0.05, c -> c.windLineOpacity, (c, v) -> c.windLineOpacity = v),

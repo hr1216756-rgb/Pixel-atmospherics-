@@ -21,11 +21,11 @@ public final class Config {
 
 	// ---- wind lines
 	public boolean windLines = true;
-	public int windLineCount = 36;
-	public int windLineLength = 12;
+	public int windLineCount = 10;
+	public int windLineLength = 14;
 	public float windLineSpeed = 1f;
-	public float windLineOpacity = 0.6f;
-	public int windLineWidth = 1;
+	public float windLineOpacity = 0.75f;
+	public int windLineWidth = 2;
 	public int windLineColor = 0;
 
 	// ---- leaves
@@ -51,9 +51,9 @@ public final class Config {
 
 	// ---- sunlight in water
 	public boolean waterShafts = true;
-	public int shaftCount = 36;
+	public int shaftCount = 24;
 	public float shaftIntensity = 1f;
-	public int shaftLength = 18;
+	public int shaftLength = 16;
 	public float shaftWidth = 1f;
 	public float shaftSway = 1f;
 
@@ -62,19 +62,19 @@ public final class Config {
 	public int waveRange = 24;
 	public float waveSpeed = 1f;
 	public float waveSpacing = 2.5f;
-	public float waveOpacity = 0.7f;
+	public float waveOpacity = 0.5f;
 	public int waveReach = 8;
 	public boolean waveSwash = true;
 	public boolean wetSand = true;
 	/** Foam pixels per block. */
-	public int waveRes = 3;
+	public int waveRes = 4;
 
 	// ---- haze / fog
 	public boolean haze = true;
 	public float hazeDensity = 1f;
-	public int hazeStart = 40;
-	public float hazeHeight = 0.5f;
-	public int hazeLayers = 6;
+	public int hazeStart = 50;
+	public float hazeHeight = 0.4f;
+	public int hazeLayers = 4;
 	/** 0 auto, 1 white, 2 warm, 3 cool */
 	public int hazeTint = 0;
 	public boolean hazeDawnBoost = true;
@@ -82,13 +82,13 @@ public final class Config {
 
 	// ---- clouds
 	public boolean clouds = true;
-	public int cloudHeight = 175;
+	public int cloudHeight = 150;
 	public float cloudCoverage = 0.5f;
 	public float cloudScale = 1f;
 	public float cloudSpeed = 1f;
 	public float cloudThickness = 1f;
-	public int cloudCell = 14;
-	public int cloudRadius = 340;
+	public int cloudCell = 12;
+	public int cloudRadius = 420;
 	public float cloudOpacity = 1f;
 	public float cloudShade = 1f;
 	public boolean hideVanillaClouds = true;
@@ -112,7 +112,7 @@ public final class Config {
 		windGust = (float) Mx.clamp(windGust, 0, 3);
 		windTurbulence = (float) Mx.clamp(windTurbulence, 0, 3);
 
-		windLineCount = Mx.clamp(windLineCount, 0, 150);
+		windLineCount = Mx.clamp(windLineCount, 0, 60);
 		windLineLength = Mx.clamp(windLineLength, 3, 24);
 		windLineSpeed = (float) Mx.clamp(windLineSpeed, 0.1, 4);
 		windLineOpacity = (float) Mx.clamp(windLineOpacity, 0, 1);

@@ -19,7 +19,12 @@ final class ConfigIO {
 		if (Files.exists(FILE)) {
 			try {
 				Config c = GSON.fromJson(Files.readString(FILE), Config.class);
-				if (c != null) Config.INSTANCE = c;
+				if (c != null && c.configVersion >= Config.VERSION) {
+					Config.INSTANCE = c;
+				} else if (c != null) {
+					// older defaults: start fresh, but keep the saved vanilla cloud setting so it can still be restored
+					Config.INSTANCE.vanillaCloudBackup = c.vanillaCloudBackup == null ? "" : c.vanillaCloudBackup;
+				}
 			} catch (IOException | RuntimeException e) {
 				PixelAtmosClient.LOGGER.warn("Could not read {}, using defaults", FILE, e);
 				Config.INSTANCE = new Config();

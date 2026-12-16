@@ -4,6 +4,10 @@ package id.pixelatmos;
 public final class Config {
 	public static Config INSTANCE = new Config();
 
+	/** Bumped when defaults change enough that an older saved file should be replaced. */
+	static final int VERSION = 2;
+	public int configVersion = VERSION;
+
 	// ---- general
 	public boolean enabled = true;
 	/** Snap positions and rotations to a pixel grid so everything looks like pixel art. */
